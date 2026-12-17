@@ -1,0 +1,13 @@
+bed1 : https://wokwi.com/projects/482670873789993985
+bed2 : https://wokwi.com/projects/482670862344785921
+bed3 : https://wokwi.com/projects/482670844094317569
+gateway : https://wokwi.com/projects/482670900881007617
+
+MQTT link : https://www.hivemq.com/demos/websocket-client/
+Host :  broker.hivemq.com
+Port : 8884
+SSL : فاضيه 
+وبعدين اعمل connect ينور اغضر 
+
+Subscriptions : add new subscriotions 
+name : cs412/team_pm/#
